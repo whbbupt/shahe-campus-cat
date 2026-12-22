@@ -109,6 +109,7 @@ course_starter/
 | 开发中 | 每完成一小块就提交 | `git commit`（模板自动弹出）或 `/commit` |
 | 需要真机 | agent 暂停，你操作并留证据 | `/physical-verify <事项>`，证据入 `evidence/` |
 | 收工 | 写日志并自检 | `/devlog`，`python scripts/check_all.py` |
+| 提交 PR | 检查改动范围与描述 | [Pull Request 提交检查清单](docs/guides/pull-request-checklist.md) |
 | 里程碑前 | 严格检查、打标签 | `python scripts/check_all.py --final`，`git tag -a M2-... ` |
 
 ## 提交信息速查
@@ -159,7 +160,3 @@ type：`feat fix docs test refactor perf build ci chore revert hw`。`feat/fix/r
 **Q：Windows 下钩子不生效？** 使用 Git for Windows，确认 `git config core.hooksPath` 为 `.githooks`；仍有问题时运行 `python scripts/check_commit_msg.py --log` 手动自查，并告知教师。
 
 </details>
-
-
-
-
